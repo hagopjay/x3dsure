@@ -1,0 +1,20 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix schema: <https://schema.org/> .
+@prefix court: <urn:x3dsure:court#> .
+
+court:SceneShape a sh:NodeShape ; sh:targetClass court:Scene ;
+  sh:property [ sh:path dcterms:title ; sh:minCount 1 ; sh:message "a scene needs a title" ] ;
+  sh:property [ sh:path dcterms:creator ; sh:minCount 1 ; sh:message "a scene says who made it" ] ;
+  sh:property [ sh:path dcterms:license ; sh:minCount 1 ; sh:maxCount 1 ; sh:message "a scene carries exactly one licence" ] .
+
+# A scene that claims to show a real thing owes more: what it is, which one, where the evidence came from.
+court:ThingShape a sh:NodeShape ; sh:targetClass schema:Product ;
+  sh:property [ sh:path schema:name ; sh:minCount 1 ; sh:message "a real thing needs a name" ] ;
+  sh:property [ sh:path schema:identifier ; sh:minCount 1 ; sh:message "a real thing needs an identifier, or nobody can fetch it" ] ;
+  sh:property [ sh:path court:mass ; sh:maxCount 1 ; sh:datatype xsd:double ; sh:minExclusive 0.0 ; sh:message "a mass is one positive number, in kg" ] ;
+  sh:property [ sh:path [ sh:inversePath schema:about ] ; sh:minCount 1 ;
+    sh:node [ sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:message "say where the evidence about a real thing came from" ] ] ;
+    sh:message "a scene about a real thing says what it was derived from (meta reference)" ] .

@@ -1,0 +1,633 @@
+{
+ "caught": {
+  "misspelt-00": [
+   "alike",
+   "said",
+   "schema"
+  ],
+  "misspelt-01": [
+   "said",
+   "schema"
+  ],
+  "misspelt-02": [
+   "schema"
+  ],
+  "misspelt-03": [
+   "schema"
+  ],
+  "misspelt-04": [
+   "said",
+   "schema"
+  ],
+  "misspelt-05": [
+   "schema"
+  ],
+  "misspelt-06": [
+   "schema"
+  ],
+  "misspelt-07": [
+   "schema"
+  ],
+  "misspelt-08": [
+   "schema",
+   "semantic"
+  ],
+  "misspelt-09": [
+   "said",
+   "schema"
+  ],
+  "misspelt-10": [
+   "schema",
+   "semantic"
+  ],
+  "misspelt-11": [
+   "schema"
+  ],
+  "left_out-00": [
+   "schema",
+   "semantic"
+  ],
+  "left_out-01": [],
+  "left_out-02": [
+   "said"
+  ],
+  "left_out-03": [
+   "alive",
+   "schema",
+   "semantic"
+  ],
+  "left_out-04": [
+   "schema",
+   "semantic"
+  ],
+  "left_out-05": [
+   "said"
+  ],
+  "left_out-06": [
+   "schema",
+   "semantic"
+  ],
+  "left_out-07": [
+   "said"
+  ],
+  "left_out-08": [
+   "schema",
+   "semantic"
+  ],
+  "left_out-09": [],
+  "left_out-10": [],
+  "left_out-11": [],
+  "deleted-00": [
+   "said"
+  ],
+  "deleted-01": [
+   "said"
+  ],
+  "deleted-02": [
+   "said"
+  ],
+  "deleted-03": [
+   "semantic"
+  ],
+  "deleted-04": [],
+  "deleted-05": [
+   "standing"
+  ],
+  "deleted-06": [
+   "said"
+  ],
+  "deleted-07": [],
+  "deleted-08": [
+   "semantic"
+  ],
+  "deleted-09": [
+   "said",
+   "semantic",
+   "standing"
+  ],
+  "deleted-10": [
+   "said"
+  ],
+  "deleted-11": [
+   "semantic"
+  ],
+  "cut_wire-00": [
+   "alive"
+  ],
+  "cut_wire-01": [
+   "alive"
+  ],
+  "cut_wire-02": [
+   "alive"
+  ],
+  "cut_wire-03": [
+   "alive"
+  ],
+  "cut_wire-04": [
+   "alive"
+  ],
+  "cut_wire-05": [
+   "alive"
+  ],
+  "cut_wire-06": [
+   "alive"
+  ],
+  "cut_wire-07": [
+   "alive"
+  ],
+  "cut_wire-08": [
+   "alive"
+  ],
+  "cut_wire-09": [
+   "alive"
+  ],
+  "cut_wire-10": [
+   "alive"
+  ],
+  "cut_wire-11": [
+   "alive"
+  ],
+  "rewired-00": [
+   "alive",
+   "semantic"
+  ],
+  "rewired-01": [
+   "semantic"
+  ],
+  "rewired-02": [
+   "semantic"
+  ],
+  "rewired-03": [
+   "alive",
+   "semantic"
+  ],
+  "rewired-04": [
+   "semantic"
+  ],
+  "rewired-05": [
+   "semantic"
+  ],
+  "rewired-06": [
+   "semantic"
+  ],
+  "rewired-07": [
+   "semantic"
+  ],
+  "rewired-08": [
+   "semantic"
+  ],
+  "rewired-09": [
+   "alive",
+   "semantic"
+  ],
+  "rewired-10": [
+   "semantic"
+  ],
+  "rewired-11": [
+   "semantic"
+  ],
+  "rescaled-00": [
+   "standing"
+  ],
+  "rescaled-01": [],
+  "rescaled-02": [],
+  "rescaled-03": [],
+  "rescaled-04": [],
+  "rescaled-05": [],
+  "rescaled-06": [],
+  "rescaled-07": [],
+  "rescaled-08": [],
+  "rescaled-09": [],
+  "rescaled-10": [],
+  "rescaled-11": [
+   "standing"
+  ],
+  "sign-00": [
+   "alike",
+   "semantic"
+  ],
+  "sign-01": [
+   "schema",
+   "semantic"
+  ],
+  "sign-02": [
+   "schema",
+   "semantic"
+  ],
+  "sign-03": [
+   "schema",
+   "semantic"
+  ],
+  "sign-04": [
+   "schema",
+   "semantic"
+  ],
+  "sign-05": [
+   "schema",
+   "semantic"
+  ],
+  "sign-06": [],
+  "sign-07": [
+   "schema",
+   "semantic"
+  ],
+  "sign-08": [],
+  "sign-09": [
+   "schema",
+   "semantic"
+  ],
+  "sign-10": [],
+  "sign-11": [
+   "standing"
+  ],
+  "swapped-00": [
+   "standing"
+  ],
+  "swapped-01": [
+   "alike"
+  ],
+  "swapped-02": [],
+  "swapped-03": [
+   "standing"
+  ],
+  "swapped-04": [],
+  "swapped-05": [
+   "alike"
+  ],
+  "swapped-06": [],
+  "swapped-07": [],
+  "swapped-08": [
+   "standing"
+  ],
+  "swapped-09": [
+   "semantic"
+  ],
+  "swapped-10": [],
+  "swapped-11": [],
+  "lost_number-00": [
+   "hands",
+   "hinge",
+   "lit",
+   "scale",
+   "schema",
+   "seen",
+   "standing",
+   "twice",
+   "units"
+  ],
+  "lost_number-01": [
+   "hands",
+   "hinge",
+   "lit",
+   "scale",
+   "schema",
+   "seen",
+   "standing",
+   "twice",
+   "units"
+  ],
+  "lost_number-02": [
+   "hands",
+   "heard",
+   "hinge",
+   "levels",
+   "lit",
+   "scale",
+   "schema",
+   "seen",
+   "standing",
+   "units"
+  ],
+  "lost_number-03": [
+   "hands",
+   "heard",
+   "hinge",
+   "levels",
+   "lit",
+   "scale",
+   "schema",
+   "seen",
+   "standing",
+   "twice",
+   "units"
+  ],
+  "lost_number-04": [
+   "schema"
+  ],
+  "lost_number-05": [
+   "hands",
+   "heard",
+   "hinge",
+   "levels",
+   "lit",
+   "scale",
+   "schema",
+   "seen",
+   "standing",
+   "twice",
+   "units"
+  ],
+  "lost_number-06": [
+   "hands",
+   "heard",
+   "hinge",
+   "levels",
+   "lit",
+   "scale",
+   "schema",
+   "seen",
+   "standing",
+   "twice",
+   "units"
+  ],
+  "lost_number-07": [
+   "schema"
+  ],
+  "lost_number-08": [
+   "schema"
+  ],
+  "lost_number-09": [
+   "hands",
+   "heard",
+   "hinge",
+   "levels",
+   "lit",
+   "scale",
+   "schema",
+   "seen",
+   "standing",
+   "twice",
+   "units"
+  ],
+  "lost_number-10": [
+   "schema"
+  ],
+  "lost_number-11": [
+   "hands",
+   "heard",
+   "hinge",
+   "levels",
+   "lit",
+   "scale",
+   "schema",
+   "seen",
+   "standing",
+   "twice",
+   "units"
+  ],
+  "bad_face-00": [
+   "closed"
+  ],
+  "bad_face-01": [
+   "closed"
+  ],
+  "bad_face-02": [
+   "closed"
+  ],
+  "bad_face-03": [
+   "closed"
+  ],
+  "bad_face-04": [
+   "closed"
+  ],
+  "bad_face-05": [
+   "closed"
+  ],
+  "bad_face-06": [
+   "closed"
+  ],
+  "bad_face-07": [
+   "closed"
+  ],
+  "bad_face-08": [
+   "closed"
+  ],
+  "bad_face-09": [
+   "closed"
+  ],
+  "bad_face-10": [
+   "closed"
+  ],
+  "bad_face-11": [
+   "closed"
+  ],
+  "renamed-00": [
+   "alive",
+   "schema",
+   "semantic"
+  ],
+  "renamed-01": [
+   "schema",
+   "semantic"
+  ],
+  "renamed-02": [
+   "schema",
+   "semantic"
+  ],
+  "renamed-03": [
+   "schema",
+   "semantic"
+  ],
+  "renamed-04": [
+   "alive",
+   "schema",
+   "semantic"
+  ],
+  "renamed-05": [
+   "schema",
+   "semantic"
+  ],
+  "renamed-06": [
+   "schema",
+   "semantic"
+  ],
+  "renamed-07": [
+   "schema",
+   "semantic"
+  ],
+  "renamed-08": [
+   "alive",
+   "schema",
+   "semantic"
+  ],
+  "renamed-09": [
+   "schema",
+   "semantic"
+  ],
+  "renamed-10": [
+   "schema",
+   "semantic"
+  ],
+  "renamed-11": [
+   "hinge",
+   "schema",
+   "semantic"
+  ]
+ },
+ "what": {
+  "misspelt-00": "Box in BenchPick: size written as isze",
+  "misspelt-01": "PhysicalMaterial in Incline: roughness written as ruoghness",
+  "misspelt-02": "Transform in Scene: translation written as tranlsation",
+  "misspelt-03": "PhysicalMaterial in Ball: transparency written as tranpsarency",
+  "misspelt-04": "PhysicalMaterial in Wrist: metallic written as metalilc",
+  "misspelt-05": "Transform in Scene: rotation written as rotatoin",
+  "misspelt-06": "TouchSensor in DoorTouch: description written as descritpion",
+  "misspelt-07": "PhysicalMaterial in Scene: transparency written as transparecny",
+  "misspelt-08": "ROUTE in Scene: fromField written as fromFiled",
+  "misspelt-09": "Box in BenchPick: size written as szie",
+  "misspelt-10": "MetadataDouble in Bracket: containerField written as contaienrField",
+  "misspelt-11": "TouchSensor in ResetTouch: description written as descripiton",
+  "left_out-00": "field in Safety: accessType left out",
+  "left_out-01": "Transform in Casting: translation left out",
+  "left_out-02": "Box in Shoulder: size left out",
+  "left_out-03": "ROUTE in Scene: toNode left out",
+  "left_out-04": "ROUTE in Scene: toNode left out",
+  "left_out-05": "Cylinder in Wrist: radius left out",
+  "left_out-06": "ROUTE in Scene: fromNode left out",
+  "left_out-07": "Cylinder in Beacon: height left out",
+  "left_out-08": "ROUTE in Scene: fromField left out",
+  "left_out-09": "PointLight in Scene: radius left out",
+  "left_out-10": "PhysicalMaterial in Scene: transparency left out",
+  "left_out-11": "Transform in Scene: rotation left out",
+  "deleted-00": "Appearance in Ball deleted",
+  "deleted-01": "Appearance in FloorMat deleted",
+  "deleted-02": "PhysicalMaterial in BenchPick deleted",
+  "deleted-03": "Coordinate in CastingShape deleted",
+  "deleted-04": "Transform in Scene deleted",
+  "deleted-05": "Shape in Scene deleted",
+  "deleted-06": "Appearance in BenchPlace deleted",
+  "deleted-07": "Transform in Incline deleted",
+  "deleted-08": "Script in Safety deleted",
+  "deleted-09": "Box in Incline deleted",
+  "deleted-10": "PhysicalMaterial in Scene deleted",
+  "deleted-11": "Shape in Incline deleted",
+  "cut_wire-00": "wire Clock to ElbowPath cut",
+  "cut_wire-01": "wire ResetTouch to Safety cut",
+  "cut_wire-02": "wire ElbowPath to Elbow cut",
+  "cut_wire-03": "wire Clock to ShoulderPath cut",
+  "cut_wire-04": "wire BeamToggle to Safety cut",
+  "cut_wire-05": "wire ShoulderPath to Shoulder cut",
+  "cut_wire-06": "wire Beats to BallPath cut",
+  "cut_wire-07": "wire DoorTouch to DoorToggle cut",
+  "cut_wire-08": "wire YawPath to Yaw cut",
+  "cut_wire-09": "wire BeaconPath to BeaconMat cut",
+  "cut_wire-10": "wire BeamTouch to BeamToggle cut",
+  "cut_wire-11": "wire BallPath to Ball cut",
+  "rewired-00": "wire fromNode DoorTouch became YawPath",
+  "rewired-01": "wire fromField isActive became toggle_changed",
+  "rewired-02": "wire fromNode Clock became StartTouch",
+  "rewired-03": "wire fromNode BeamTouch became YawPath",
+  "rewired-04": "wire toField set_rotation became reset",
+  "rewired-05": "wire fromField fraction_changed became isActive",
+  "rewired-06": "wire toNode Ball became BeaconMat",
+  "rewired-07": "wire toField set_rotation became start",
+  "rewired-08": "wire fromField fraction_changed became toggle_changed",
+  "rewired-09": "wire toNode WristPath became Yaw",
+  "rewired-10": "wire fromField value_changed became fraction_changed",
+  "rewired-11": "wire toField set_fraction became set_emissiveColor",
+  "rescaled-00": "Transform in WallLeft: translation 2.2 rescaled to 4.4",
+  "rescaled-01": "PhysicalMaterial in Scene: roughness 0.4 rescaled to 0.36",
+  "rescaled-02": "PhysicalMaterial in Incline: baseColor 0.9 rescaled to 0.864",
+  "rescaled-03": "Transform in Casting: translation 1.072 rescaled to 0.536",
+  "rescaled-04": "Viewpoint in Wide: fieldOfView 0.8 rescaled to 0.88",
+  "rescaled-05": "PositionInterpolator in BallPath: key 0.0625 rescaled to 0.125",
+  "rescaled-06": "PhysicalMaterial in BenchPick: baseColor 0.26 rescaled to 0.13",
+  "rescaled-07": "DirectionalLight in Scene: color 0.95 rescaled to 0.855",
+  "rescaled-08": "PhysicalMaterial in BenchPlace: metallic 0.5 rescaled to 0.48",
+  "rescaled-09": "Box in Scene: size 0.07 rescaled to 0.14",
+  "rescaled-10": "PhysicalMaterial in Scene: transparency 0.82 rescaled to 0.41",
+  "rescaled-11": "Transform in Buttons: translation 0.52 rescaled to 0.572",
+  "sign-00": "Box in Incline: size 0.004 turned to -0.004",
+  "sign-01": "PhysicalMaterial in Incline: roughness 0.6 turned to -0.6",
+  "sign-02": "PhysicalMaterial in Scene: baseColor 0.75 turned to -0.75",
+  "sign-03": "PhysicalMaterial in BeaconMat: emissiveColor 0.02 turned to -0.02",
+  "sign-04": "PhysicalMaterial in Buttons: roughness 0.3 turned to -0.3",
+  "sign-05": "PhysicalMaterial in BenchPick: metallic 0.5 turned to -0.5",
+  "sign-06": "Transform in Scene: translation -2.7 turned to 2.7",
+  "sign-07": "Cylinder in Plinth: height 1.0 turned to -1.0",
+  "sign-08": "Transform in BenchPick: translation -0.2 turned to 0.2",
+  "sign-09": "Cylinder in Mast: radius 0.008 turned to -0.008",
+  "sign-10": "Transform in Scene: translation 0.95 turned to -0.95",
+  "sign-11": "Transform in Scene: translation 2.35 turned to -2.35",
+  "swapped-00": "Transform in Buttons: two numbers of translation changed places",
+  "swapped-01": "Box in Incline: two numbers of size changed places",
+  "swapped-02": "PhysicalMaterial in Shoulder: two numbers of baseColor changed places",
+  "swapped-03": "Transform in Scene: two numbers of translation changed places",
+  "swapped-04": "Box in Scene: two numbers of size changed places",
+  "swapped-05": "Box in Incline: two numbers of size changed places",
+  "swapped-06": "PhysicalMaterial in BenchPick: two numbers of baseColor changed places",
+  "swapped-07": "Background in Scene: two numbers of skyColor changed places",
+  "swapped-08": "Box in Buttons: two numbers of size changed places",
+  "swapped-09": "Viewpoint in Cell: two numbers of orientation changed places",
+  "swapped-10": "PhysicalMaterial in Scene: two numbers of baseColor changed places",
+  "swapped-11": "Box in Scene: two numbers of size changed places",
+  "lost_number-00": "Box in Scene: one number of size lost",
+  "lost_number-01": "Box in Scene: one number of size lost",
+  "lost_number-02": "Transform in Wrist: one number of translation lost",
+  "lost_number-03": "Transform in Scene: one number of rotation lost",
+  "lost_number-04": "PhysicalMaterial in Shoulder: one number of baseColor lost",
+  "lost_number-05": "Transform in Scene: one number of rotation lost",
+  "lost_number-06": "Transform in Scene: one number of rotation lost",
+  "lost_number-07": "PhysicalMaterial in Scene: one number of baseColor lost",
+  "lost_number-08": "PhysicalMaterial in Mast: one number of baseColor lost",
+  "lost_number-09": "Transform in Incline: one number of translation lost",
+  "lost_number-10": "PhysicalMaterial in BenchPlace: one number of baseColor lost",
+  "lost_number-11": "Transform in Incline: one number of translation lost",
+  "bad_face-00": "IndexedFaceSet in CastingShape: a face missing",
+  "bad_face-01": "IndexedFaceSet in BracketShape: a face turned over",
+  "bad_face-02": "IndexedFaceSet in CastingShape: a face turned over",
+  "bad_face-03": "IndexedFaceSet in CastingShape: a face missing",
+  "bad_face-04": "IndexedFaceSet in CastingShape: a face missing",
+  "bad_face-05": "IndexedFaceSet in BracketShape: a face turned over",
+  "bad_face-06": "IndexedFaceSet in BracketShape: a face turned over",
+  "bad_face-07": "IndexedFaceSet in CastingShape: a face missing",
+  "bad_face-08": "IndexedFaceSet in CastingShape: a face turned over",
+  "bad_face-09": "IndexedFaceSet in BracketShape: a face missing",
+  "bad_face-10": "IndexedFaceSet in BracketShape: a face missing",
+  "bad_face-11": "IndexedFaceSet in CastingShape: a face tied to the wrong point",
+  "renamed-00": "BallPath renamed to CastingShape",
+  "renamed-01": "Bracket renamed to BallPath",
+  "renamed-02": "Beats renamed to Clock",
+  "renamed-03": "Cell renamed to ResetTouch",
+  "renamed-04": "BeaconPath renamed to Pedestal",
+  "renamed-05": "Plinth renamed to Wrist",
+  "renamed-06": "Cell renamed to BenchPlace",
+  "renamed-07": "CastingShape renamed to FloorMat",
+  "renamed-08": "ElbowPath renamed to BeamTouch",
+  "renamed-09": "CastingShape renamed to BenchPlace",
+  "renamed-10": "BenchPlace renamed to WallBack",
+  "renamed-11": "Mast renamed to Elbow"
+ },
+ "costs": {
+  "schema": 0.04357780503448402,
+  "semantic": 0.22195743618966002,
+  "alive": 0.0005256895000033621,
+  "loops": 0.0008538755344805123,
+  "closed": 0.1325588294482805,
+  "flashes": 0.0003097164770161757,
+  "races": 9.375828735180963e-05,
+  "twice": 0.015297316614949565,
+  "scale": 0.015797547781602035,
+  "seen": 0.001552442522989915,
+  "lit": 0.000690729086204817,
+  "heard": 6.20567701094194e-05,
+  "levels": 4.3113212645896536e-05,
+  "wasted": 0.011253400885048047,
+  "drawn": 4.8644522984818914e-05,
+  "hinge": 0.0006502692471240048,
+  "units": 0.0006495876321805135,
+  "grid": 1.932606321248783e-05,
+  "starts": 0.00011381866091601975,
+  "hands": 0.0003614781149427399,
+  "modes": 3.858701722947444e-05,
+  "written": 0.00012329233907715613,
+  "standing": 0.0005369010000047888,
+  "alike": 0.0004529691609278238,
+  "said": 0.0004221358390821834
+ },
+ "alarms": {
+  "BeaconMat renamed everywhere": [
+   "said"
+  ]
+ }
+}

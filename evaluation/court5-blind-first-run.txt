@@ -1,0 +1,14 @@
+76 pairs: x3d_mcp's rules 31, with the checks of this library 35 (35% to 57%)
+  semantic   30
+  schema     8
+  loops      2
+  said       2
+  closed     1
+said something about one of 96 healthy files:
+  said       11
+  semantic   2
+  standing   2
+ADDED  court-5/set-a fault-12.x3d ['loops']: The looping path is not closed: the last keyValue is the fourth corner, not the first corner again, so at each wrap of the clock the value jumps from the end of
+ADDED  court-5/set-s fault-01.x3d ['closed']: Two faces of the solid are listed clockwise as seen from outside while solid and ccw keep their defaults.
+ADDED  court-5/set-s fault-07.x3d ['loops']: The TimeSensor has loop='true' although the motion is meant to play once and stop at the end.
+ADDED  court-5/set-s fault-16.x3d ['said']: The Appearance holds only the texture and no Material, so the surface is unlit and ignores the dim light.

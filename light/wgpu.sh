@@ -1,0 +1,2 @@
+# wgpu.sh DIR OUT : every camera at every turn, drawn by x3d.wgpu
+cd ${COURT:-.}/$1; mkdir -p ${COURT:-.}/$2; S=$(python3 -c "import json;print(json.load(open('stage.json'))['size'])"); for f in stage-*.x3d; do t=${f#stage-}; t=${t%.x3d}; for v in 0 1 2 3 4; do ${X3D_VIEW:-x3d-view} render $f -o ${COURT:-.}/$2/Photo$((v+1))-$t.png --viewpoint $v --size ${S}x${S} >/dev/null 2>&1 || echo bad $f $v; done; done; ls ${COURT:-.}/$2 | wc -l

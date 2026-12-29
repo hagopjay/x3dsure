@@ -1,0 +1,32 @@
+faults caught: 107 of 132 = 81% (74% to 87%)
+harmless edits stopped: 1 of 42 {'BeaconMat renamed everywhere': {'said'}}
+running total, best first: [('schema', 48), ('semantic', 66), ('alive', 78), ('closed', 90), ('said', 98), ('standing', 105), ('alike', 107)]
+caught by nobody else: {'schema': 10, 'semantic': 13, 'alive': 12, 'closed': 12, 'standing': 7, 'alike': 2, 'said': 8}
+best order for stopping early: ['levels', 'alive', 'said', 'standing', 'alike', 'hinge', 'schema', 'closed', 'semantic', 'grid', 'modes', 'drawn', 'heard', 'races', 'starts', 'written', 'flashes', 'hands', 'units', 'lit', 'loops', 'seen', 'wasted', 'twice', 'scale']
+smallest set with the same catches: ['schema', 'semantic', 'alive', 'closed', 'said', 'standing', 'alike']
+schema and semantic as two reviewers: {'found': 66, 'total': 80.66666666666667, 'hidden': 14.666666666666671, 'sd': 6.5404722901161945}
+missed: Transform in Casting: translation left out
+missed: PointLight in Scene: radius left out
+missed: PhysicalMaterial in Scene: transparency left out
+missed: Transform in Scene: rotation left out
+missed: Transform in Scene deleted
+missed: Transform in Incline deleted
+missed: PhysicalMaterial in Scene: roughness 0.4 rescaled to 0.36
+missed: PhysicalMaterial in Incline: baseColor 0.9 rescaled to 0.864
+missed: Transform in Casting: translation 1.072 rescaled to 0.536
+missed: Viewpoint in Wide: fieldOfView 0.8 rescaled to 0.88
+missed: PositionInterpolator in BallPath: key 0.0625 rescaled to 0.125
+missed: PhysicalMaterial in BenchPick: baseColor 0.26 rescaled to 0.13
+missed: DirectionalLight in Scene: color 0.95 rescaled to 0.855
+missed: PhysicalMaterial in BenchPlace: metallic 0.5 rescaled to 0.48
+missed: Box in Scene: size 0.07 rescaled to 0.14
+missed: PhysicalMaterial in Scene: transparency 0.82 rescaled to 0.41
+missed: Transform in Scene: translation -2.7 turned to 2.7
+missed: Transform in BenchPick: translation -0.2 turned to 0.2
+missed: Transform in Scene: translation 0.95 turned to -0.95
+missed: PhysicalMaterial in Shoulder: two numbers of baseColor changed places
+missed: Box in Scene: two numbers of size changed places
+missed: PhysicalMaterial in BenchPick: two numbers of baseColor changed places
+missed: Background in Scene: two numbers of skyColor changed places
+missed: PhysicalMaterial in Scene: two numbers of baseColor changed places
+missed: Box in Scene: two numbers of size changed places

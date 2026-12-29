@@ -1,0 +1,11 @@
+// node shots.mjs ENGINE SCENE(dir/scene.x3d under root) OUTPREFIX view,view [optjson]
+import{createRequire}from'module';import http from'http';import fs from'fs';import path from'path';const require=createRequire(import.meta.url);const{chromium}=require('playwright');
+const[,,eng,scene,out,views,opt='']=process.argv,root=process.env.COURT||process.cwd();const mime={html:'text/html',js:'text/javascript',mjs:'text/javascript',css:'text/css',jpg:'image/jpeg',png:'image/png',x3d:'model/x3d+xml',wasm:'application/wasm',json:'application/json'};
+const s=http.createServer((q,r)=>{const p=path.join(root,decodeURIComponent(new URL(q.url,'http://x').pathname));fs.readFile(p,(e,b)=>{r.writeHead(e?404:200,{'content-type':mime[p.split('.').pop()]||'application/octet-stream','access-control-allow-origin':'*'});r.end(e?'':b)})}).listen(0,'127.0.0.1');await new Promise(r=>s.on('listening',r));const base=`http://127.0.0.1:${s.address().port}`;
+const b=await chromium.launch({executablePath:process.env.CHROME,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--force-color-profile=srgb']});const p=await b.newPage({viewport:{width:640,height:640}});p.on('pageerror',e=>console.log('PAGE',String(e).slice(0,300)));p.on('console',m=>{if(['error','warning'].includes(m.type()))/GPU stall|404|adapters|unload/.test(m.text())||console.log('CONSOLE',m.text().slice(0,200))});
+
+// batch: node shots.mjs ENGINE DIR OUTDIR  -> every camera at every turn
+const st=JSON.parse(fs.readFileSync(path.join(root,scene,'stage.json')));fs.mkdirSync(out,{recursive:true});await p.setViewportSize({width:st.size,height:st.size});
+for(const t of st.turns){await p.goto(`${base}/eng/page.html?e=${eng}&size=${st.size}&scene=/${scene}/stage-${t}.x3d&opt=${encodeURIComponent(opt)}`);await p.waitForFunction('window.ok',null,{timeout:90000});const err=await p.evaluate('window.err');if(err){console.log('ERR',err);process.exitCode=1;break}if(t===st.turns[0])console.log(await p.evaluate('window.ver'));
+for(const v of st.cameras){await p.evaluate(v=>window.view(v),v);await p.screenshot({path:`${out}/${v}-${t}.png`,clip:{x:0,y:0,width:st.size,height:st.size}})}}
+await b.close();s.close();

@@ -1,0 +1,34 @@
+36 pairs: x3d_mcp's rules 13, with the checks of this library 18 (34% to 66%)
+  semantic   13
+  loops      2
+  closed     1
+  schema     1
+  drawn      1
+  seen       1
+  said       1
+said something about one of 46 healthy files:
+  said       4
+  seen       1
+ADDED  court-5/set-a fault-12.x3d ['loops']: The looping path is not closed: the last keyValue is the fourth corner, not the first corner again, so at each wrap of the clock the value jumps from the end of
+ADDED  court-5/set-s fault-01.x3d ['closed']: Two faces of the solid are listed clockwise as seen from outside while solid and ccw keep their defaults.
+ADDED  court-5/set-s fault-07.x3d ['loops']: The TimeSensor has loop='true' although the motion is meant to play once and stop at the end.
+ADDED  court-5/set-s fault-11.x3d ['drawn']: The prototype body has two root nodes; only the first node of a ProtoBody is rendered.
+ADDED  court-5/set-s fault-16.x3d ['said']: The Appearance holds only the texture and no Material, so the surface is unlit and ignores the dim light.
+MISSED court-5/set-a fault-01.x3d: The PositionInterpolator keyValues are written as offsets from the platform's resting place (0 0 0 to 0 2 0), but they are routed to Transform.translation, which is absolute, so the animation overwrit
+MISSED court-5/set-a fault-03.x3d: The IntegerSequencer keys are 0 0.5 1 for three states; a sequencer holds each value until the next key, so the last state is only reached at fraction 1 and gets no share of the run.
+MISSED court-5/set-a fault-04.x3d: The ProximitySensor sits outside the Transform that places the gatehouse at x=20, so its box is centred on the world origin and not on the doorway.
+MISSED court-5/set-a fault-05.x3d: The Script computes the start time from Date.now(), which is wall-clock milliseconds, instead of the event timestamp in seconds; the SFTime it sends is a thousand times too large.
+MISSED court-5/set-a fault-08.x3d: The ScalarChaser is left with its default initialValue/initialDestination of 0 although the lamp it drives starts at intensity 1, so the first fade starts from 0 instead of from the lamp's present lev
+MISSED court-5/set-a fault-09.x3d: The drawer front has its own TouchSensor deeper in the hierarchy; a pointing sensor nearer the geometry takes the pointer and the ancestor's sensor is ignored, but only the cabinet's sensor is routed 
+MISSED court-5/set-a fault-10.x3d: The 'off' button is wired through a BooleanTrigger straight to the lamp; BooleanTrigger.triggerTrue always sends TRUE, so the off button switches the lamp on.
+MISSED court-5/set-a fault-13.x3d: The prototype declares a period field and the instance sets it, but the body has no IS connection from that field to the clock's cycleInterval, so the value is never used.
+MISSED court-5/set-a fault-14.x3d: The 'carry on' button is routed to the clock's startTime; a paused TimeSensor is still active and ignores startTime, so nothing resumes (resumeTime was needed).
+MISSED court-5/set-a fault-16.x3d: The close-up Viewpoint has jump='false', so binding it does not move the viewer to it.
+MISSED court-5/set-a fault-17.x3d: The first clock's isActive is routed straight to the TimeTrigger, which fires when isActive becomes TRUE, that is when the gate starts to rise, not when it has finished (the falling edge had to be tur
+MISSED court-5/set-a fault-18.x3d: The Script's SFNode field is given as value='Crate', a name in an attribute, instead of a contained node (USE); the field stays NULL.
+MISSED court-5/set-a fault-19.x3d: The PlaneSensor has autoOffset='false', so every drag starts again from zero offset instead of from where the last drag ended.
+MISSED court-5/set-s fault-05.x3d: The TextureTransform rotates the picture without a center, so it turns about the texture origin (a corner) instead of the middle of the picture.
+MISSED court-5/set-s fault-06.x3d: The script freezes the animation by switching TimeSensor.enabled off and on instead of sending pauseTime and resumeTime.
+MISSED court-5/set-s fault-09.x3d: The script builds the MFVec3f with a JavaScript array as its single argument, new MFVec3f([a, b]), instead of passing the values as arguments.
+MISSED court-5/set-s fault-10.x3d: The script assigns addChildren twice in the same handler; the second assignment replaces the first before either is processed.
+MISSED court-5/set-s fault-13.x3d: The hut's coordinates are written with Z as the height (a Z-up source), while the ElevationGrid ground lies in the XZ plane with Y up.

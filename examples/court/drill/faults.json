@@ -1,0 +1,509 @@
+[
+ {
+  "name": "untouched",
+  "kind": "control",
+  "what": "nothing",
+  "verdict": "unknown",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "unknown",
+  "failed": [],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 58.6,
+  "findings": []
+ },
+ {
+  "name": "inches",
+  "kind": "fault",
+  "what": "exported in the wrong unit: 4 % too large",
+  "verdict": "fail",
+  "words": "fail",
+  "numbers": "pass",
+  "light": "fail",
+  "failed": [
+   "words:volume",
+   "light:outline"
+  ],
+  "unknown": [
+   "light:Collar",
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 56.4,
+  "findings": [
+   "words:volume: it states 564 cm3, but the skin encloses 634 cm3 at record. Way out: check the scale",
+   "light:yardstick: its outline leaves the photographed one in 13278 of 37790 border cells when seen from Photo2-000. Way out: check scale, place and missing parts"
+  ]
+ },
+ {
+  "name": "grams",
+  "kind": "fault",
+  "what": "the mass was typed in grams",
+  "verdict": "fail",
+  "words": "fail",
+  "numbers": "pass",
+  "light": "unknown",
+  "failed": [
+   "words:mass"
+  ],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 58.5,
+  "findings": [
+   "words:mass: 895 kg in 564 cm3 is 1587451 kg/m3, outside 700 to 2800 at record. Way out: check the unit of the mass and the scale"
+  ]
+ },
+ {
+  "name": "mirror",
+  "kind": "fault",
+  "what": "the picture was mirrored",
+  "verdict": "fail",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "fail",
+  "failed": [
+   "light:Battery",
+   "light:Collar",
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "unknown": [
+   "light:BadgeLeft",
+   "light:BadgeRight",
+   "light:Handle",
+   "light:Housing"
+  ],
+  "lean": true,
+  "seconds": 56.4,
+  "findings": [
+   "light:yardstick: looks rgb 0.00 0.00 0.00 but was photographed as rgb 0.43 0.43 0.44: 2954 of 3679 cells are provably off at Collar when seen from Photo2-270. Way out: compare its picture with the object, or give this node another identity",
+   "light:yardstick: looks rgb 0.16 0.05 0.03 but was photographed as rgb 0.39 0.33 0.33: 627 of 1676 cells are provably off at LabelLeft when seen from Photo1-225. Way out: compare its picture with the object, or give this node another identity",
+   "light:yardstick: looks rgb 0.36 0.10 0.06 but was photographed as rgb 0.39 0.33 0.32: 608 of 1768 cells are provably off at LabelRight when seen from Photo1-045. Way out: compare its picture with the object, or give this node another identity",
+   "light:yardstick: looks rgb 0.19 0.09 0.07 but was photographed as rgb 0.37 0.13 0.10: 7904 of 23329 cells are provably off at Battery when seen from Photo4-180. Way out: compare its picture with the object, or give this node another identity"
+  ]
+ },
+ {
+  "name": "print",
+  "kind": "fault",
+  "what": "the print of another edition: what the public set really holds",
+  "verdict": "fail",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "fail",
+  "failed": [
+   "light:Collar",
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "unknown": [
+   "light:BadgeLeft",
+   "light:BadgeRight",
+   "light:Housing"
+  ],
+  "lean": true,
+  "seconds": 59.2,
+  "findings": [
+   "light:yardstick: looks rgb 0.48 0.16 0.09 but was photographed as rgb 0.43 0.43 0.44: 1845 of 3679 cells are provably off at Collar when seen from Photo3-225. Way out: compare its picture with the object, or give this node another identity",
+   "light:yardstick: looks rgb 0.23 0.12 0.10 but was photographed as rgb 0.39 0.33 0.32: 529 of 1768 cells are provably off at LabelRight when seen from Photo1-045. Way out: compare its picture with the object, or give this node another identity",
+   "light:yardstick: looks rgb 0.20 0.12 0.11 but was photographed as rgb 0.39 0.33 0.33: 424 of 1676 cells are provably off at LabelLeft when seen from Photo1-225. Way out: compare its picture with the object, or give this node another identity"
+  ]
+ },
+ {
+  "name": "gamma",
+  "kind": "fault",
+  "what": "the picture went through the display curve twice",
+  "verdict": "unknown",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "unknown",
+  "failed": [],
+  "unknown": [
+   "light:Chuck",
+   "light:Clutch",
+   "light:Collar",
+   "light:Handle",
+   "light:Housing",
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 62.0,
+  "findings": []
+ },
+ {
+  "name": "bgr",
+  "kind": "fault",
+  "what": "red and blue were swapped",
+  "verdict": "fail",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "fail",
+  "failed": [
+   "light:Battery"
+  ],
+  "unknown": [
+   "light:BadgeLeft",
+   "light:BadgeRight",
+   "light:Handle",
+   "light:Housing",
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 50.1,
+  "findings": [
+   "light:yardstick: looks rgb 0.07 0.11 0.38 but was photographed as rgb 0.37 0.13 0.10: 12905 of 23329 cells are provably off at Battery when seen from Photo5-225. Way out: compare its picture with the object, or give this node another identity"
+  ]
+ },
+ {
+  "name": "turned",
+  "kind": "fault",
+  "what": "one triangle turned inside out",
+  "verdict": "fail",
+  "words": "unknown",
+  "numbers": "fail",
+  "light": "unknown",
+  "failed": [
+   "numbers:skin"
+  ],
+  "unknown": [
+   "numbers:semantic",
+   "numbers:closed",
+   "words:mass",
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 49.7,
+  "findings": [
+   "numbers:semantic: mesh-normal-against-winding: IndexedTriangleSet (DEF='HousingMesh') 1 of 4410 face(s) have normals pointing to the back side their winding defines (ccw=true); they light as if turned inside out.",
+   "numbers:closed: 3 edges where neighbouring faces disagree about the outside at IndexedTriangleSet HousingMesh. Way out: reverse the odd faces",
+   "numbers:skin: the skin has a side that nothing answers: a hole or a turned face at 0.0144 0.1417 0.0037. Way out: close the hole, or turn the face",
+   "words:mass: the stated mass cannot be weighed, because the skin is not closed"
+  ]
+ },
+ {
+  "name": "hole",
+  "kind": "fault",
+  "what": "one triangle lost",
+  "verdict": "fail",
+  "words": "unknown",
+  "numbers": "fail",
+  "light": "unknown",
+  "failed": [
+   "numbers:skin"
+  ],
+  "unknown": [
+   "words:mass",
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 47.8,
+  "findings": [
+   "numbers:skin: the skin has a side that nothing answers: a hole or a turned face at 0.0125 0.1426 0.0046. Way out: close the hole, or turn the face",
+   "words:mass: the stated mass cannot be weighed, because the skin is not closed"
+  ]
+ },
+ {
+  "name": "moved",
+  "kind": "fault",
+  "what": "Chuck moved up by 6 mm",
+  "verdict": "fail",
+  "words": "unknown",
+  "numbers": "fail",
+  "light": "unknown",
+  "failed": [
+   "numbers:skin"
+  ],
+  "unknown": [
+   "words:mass",
+   "light:LabelLeft",
+   "light:LabelRight",
+   "light:outline"
+  ],
+  "lean": true,
+  "seconds": 42.0,
+  "findings": [
+   "numbers:skin: the skin has a side that nothing answers: a hole or a turned face at 0.0510 0.1479 -0.0361. Way out: close the hole, or turn the face",
+   "words:mass: the stated mass cannot be weighed, because the skin is not closed"
+  ]
+ },
+ {
+  "name": "lost",
+  "kind": "fault",
+  "what": "LabelLeft left out",
+  "verdict": "fail",
+  "words": "unknown",
+  "numbers": "fail",
+  "light": "unknown",
+  "failed": [
+   "numbers:skin"
+  ],
+  "unknown": [
+   "words:mass",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 44.1,
+  "findings": [
+   "numbers:skin: the skin has a side that nothing answers: a hole or a turned face at -0.0161 0.0064 -0.0372. Way out: close the hole, or turn the face",
+   "words:mass: the stated mass cannot be weighed, because the skin is not closed"
+  ]
+ },
+ {
+  "name": "spelling",
+  "kind": "fault",
+  "what": "a field misspelled",
+  "verdict": "fail",
+  "words": "pass",
+  "numbers": "fail",
+  "light": "unknown",
+  "failed": [
+   "numbers:schema"
+  ],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 44.0,
+  "findings": [
+   "numbers:schema: Line 9: Element 'DirectionalLight', attribute 'intensty': The attribute 'intensty' is not allowed."
+  ]
+ },
+ {
+  "name": "nameless",
+  "kind": "fault",
+  "what": "a USE that points nowhere",
+  "verdict": "fail",
+  "words": "pass",
+  "numbers": "fail",
+  "light": "fail",
+  "failed": [
+   "numbers:semantic",
+   "numbers:names",
+   "light:BadgeRight"
+  ],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 60.9,
+  "findings": [
+   "numbers:semantic: use-undefined-def: USE='Surfaces' references a DEF that does not exist in this scene. Available DEF names: BadgeLeft, BadgeLeftMesh, BadgeLeftPoints, BadgeRight, BadgeRightMesh, BadgeRightPoints, Battery, BatteryMesh, BatteryPoints, Booth, Chuck, ChuckMesh, ChuckPoints, Clock, Clutch, ClutchMesh, Cl",
+   "numbers:names: it points to Surfaces, and nothing has that name at Appearance in BadgeRight (line 12). Way out: name the node, or mend the reference",
+   "light:yardstick: looks rgb 1.00 1.00 1.00 but was photographed as rgb 0.26 0.18 0.17: 2157 of 2259 cells are provably off at BadgeRight when seen from Photo1-000. Way out: compare its picture with the object, or give this node another identity"
+  ]
+ },
+ {
+  "name": "licence",
+  "kind": "fault",
+  "what": "the licence was dropped",
+  "verdict": "fail",
+  "words": "fail",
+  "numbers": "pass",
+  "light": "unknown",
+  "failed": [
+   "words:license",
+   "words:shapes"
+  ],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 60.9,
+  "findings": [
+   "words:license: the file does not say a licence at head. Way out: add <meta name=\"license\" content=\"...\"/>",
+   "words:shapes: a scene carries exactly one licence at scene"
+  ]
+ },
+ {
+  "name": "backwards",
+  "kind": "fault",
+  "what": "the turntable turns the other way",
+  "verdict": "fail",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "fail",
+  "failed": [
+   "light:turn"
+  ],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 57.2,
+  "findings": [
+   "light:turn: it turns up to 180.0 degrees away from the real turntable at Turntable. Way out: check the sign and the keys"
+  ]
+ },
+ {
+  "name": "still",
+  "kind": "fault",
+  "what": "the wire to the turntable was cut",
+  "verdict": "fail",
+  "words": "pass",
+  "numbers": "fail",
+  "light": "unknown",
+  "failed": [
+   "numbers:alive"
+  ],
+  "unknown": [
+   "numbers:semantic",
+   "numbers:answers",
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 42.0,
+  "findings": [
+   "numbers:semantic: input-from-nowhere: OrientationInterpolator (DEF='Turner') sends events but nothing in this file ROUTEs anything into it, so it never produces a value. ROUTE a TimeSensor fraction_changed (or another event) to its input.",
+   "numbers:alive: it senses, and nobody listens at TimeSensor Clock. Way out: route it, or delete it if no program outside the file listens",
+   "numbers:alive: nothing feeds it, so it never runs at OrientationInterpolator Turner. Way out: route a sensor to it",
+   "numbers:answers: no event ever passes here, in 0 kinds of gesture at Turner.value_changed -> Turntable.set_rotation. Way out: see why Turner never sends it"
+  ]
+ },
+ {
+  "name": "lamps",
+  "kind": "fault",
+  "what": "the lamps point the other way",
+  "verdict": "fail",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "fail",
+  "failed": [
+   "light:Battery",
+   "light:Handle",
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "unknown": [
+   "light:BadgeLeft",
+   "light:BadgeRight",
+   "light:Collar",
+   "light:Housing"
+  ],
+  "lean": true,
+  "seconds": 42.1,
+  "findings": [
+   "light:yardstick: looks rgb 0.87 0.76 0.75 but was photographed as rgb 0.39 0.33 0.32: 765 of 1768 cells are provably off at LabelRight when seen from Photo1-000. Way out: compare its picture with the object, or give this node another identity",
+   "light:yardstick: looks rgb 0.64 0.18 0.12 but was photographed as rgb 0.37 0.13 0.10: 9641 of 23329 cells are provably off at Battery when seen from Photo1-180. Way out: compare its picture with the object, or give this node another identity",
+   "light:yardstick: looks rgb 0.87 0.78 0.76 but was photographed as rgb 0.39 0.33 0.33: 623 of 1676 cells are provably off at LabelLeft when seen from Photo1-180. Way out: compare its picture with the object, or give this node another identity",
+   "light:yardstick: looks rgb 0.47 0.19 0.15 but was photographed as rgb 0.20 0.10 0.09: 6809 of 20403 cells are provably off at Handle when seen from Photo2-090. Way out: compare its picture with the object, or give this node another identity"
+  ]
+ },
+ {
+  "name": "spaces",
+  "kind": "harmless",
+  "what": "comments and line breaks",
+  "verdict": "unknown",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "unknown",
+  "failed": [],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 42.9,
+  "findings": []
+ },
+ {
+  "name": "names",
+  "kind": "harmless",
+  "what": "a part got another name",
+  "verdict": "unknown",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "unknown",
+  "failed": [],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 41.3,
+  "findings": []
+ },
+ {
+  "name": "jpeg",
+  "kind": "harmless",
+  "what": "the picture was saved again at quality 80",
+  "verdict": "unknown",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "unknown",
+  "failed": [],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 41.4,
+  "findings": []
+ },
+ {
+  "name": "half",
+  "kind": "harmless",
+  "what": "the picture at half the size",
+  "verdict": "unknown",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "unknown",
+  "failed": [],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 40.4,
+  "findings": []
+ },
+ {
+  "name": "title",
+  "kind": "harmless",
+  "what": "another title",
+  "verdict": "unknown",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "unknown",
+  "failed": [],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 41.4,
+  "findings": []
+ },
+ {
+  "name": "extra",
+  "kind": "harmless",
+  "what": "one more Viewpoint",
+  "verdict": "unknown",
+  "words": "pass",
+  "numbers": "pass",
+  "light": "unknown",
+  "failed": [],
+  "unknown": [
+   "light:LabelLeft",
+   "light:LabelRight"
+  ],
+  "lean": true,
+  "seconds": 41.2,
+  "findings": []
+ }
+]

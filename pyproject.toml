@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x3dsure"
+version = "0.3.0"
+description = "Evidence for 3D worlds: validation, verification, proof, evaluation and the flywheel that joins them."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["lxml>=5", "numpy>=1.26"]
+
+[project.optional-dependencies]
+proofs = ["z3-solver"]
+behaviour = ["mini-racer"]
+court = ["rdflib>=7", "pyshacl>=0.26", "opencv-python-headless", "mini-racer"]
+pictures = ["opencv-python-headless"]
+test = ["pytest", "z3-solver", "scipy", "mini-racer"]
+
+[project.scripts]
+x3dsure = "x3dsure.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+x3dsure = ["engine/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110

@@ -1,0 +1,60 @@
+120 pairs: x3d_mcp's rules 86, with the checks of this library 109 (84% to 95%)
+  semantic   85
+  schema     15
+  wasted     7
+  units      5
+  closed     4
+  said       4
+  drawn      4
+  lit        3
+  levels     3
+  seen       3
+  loops      2
+  alive      1
+  races      1
+  twice      1
+  heard      1
+said something about one of 150 healthy files:
+  said       38
+  semantic   18
+  loops      10
+  standing   3
+  seen       2
+  alive      2
+  lit        1
+  units      1
+  closed     1
+ADDED  court-4/set-a fault-04.x3d ['units']: cycleInterval is written in milliseconds (500) although the field is in seconds, so one flash takes 500 s instead of 0.5 s.
+ADDED  court-4/set-b fault-05.x3d ['closed']: The lid face is listed clockwise (3 7 6 2) while all other faces are counter-clockwise, with ccw and solid at TRUE, so the lid is back-face culled and its norma
+ADDED  court-4/set-b fault-06.x3d ['wasted']: Five colours are meant one per face, but colorPerVertex is left at its default TRUE, so the five colours are applied to the five vertices and blended across fac
+ADDED  court-4/set-b fault-07.x3d ['drawn']: The Extrusion crossSection is not closed (the first point is not repeated at the end), so only three of the four side walls are generated.
+ADDED  court-4/set-b fault-12.x3d ['wasted']: TextureTransform scale='0.25 0.25' was used to repeat the tile four times; the transform acts on texture coordinates, so 0.25 magnifies the image fourfold and 4
+ADDED  court-4/set-b fault-13.x3d ['lit']: DirectionalLight direction='0 1 0' was written as if it were the place the light comes from; direction is the way the light travels, so the sun shines upward fr
+ADDED  court-5/set-b fault-02.x3d ['drawn']: The visible wall Shape carries containerField='proxy', so it becomes the Collision node's undrawn proxy geometry instead of one of its children.
+ADDED  court-5/set-b fault-04.x3d ['levels']: The LOD has no center, so viewer distance is measured to the origin although both versions of the statue are placed 100 m away at x=100.
+ADDED  court-5/set-b fault-05.x3d ['drawn']: The prototype body refers with USE to an Appearance whose DEF is in the main scene, outside the prototype's own name scope.
+ADDED  court-5/set-b fault-06.x3d ['drawn']: The prototype body has two top-level Transforms; only the first node of a ProtoBody is the instance's rendered node, the rest are not part of the scene graph wh
+ADDED  court-5/set-b fault-12.x3d ['seen', 'units']: The table top's Box size is given in millimetres (2000 40 900) although X3D lengths are metres.
+ADDED  court-5/set-c fault-01.x3d ['lit']: The DirectionalLight sits inside the lamp fixture's Transform with the default global='false', so it lights only the fixture's own children and not the table or
+ADDED  court-5/set-c fault-02.x3d ['lit']: The PointLight radius is 3, less than the distance to any pillar, so the light reaches none of them.
+ADDED  court-5/set-c fault-04.x3d ['wasted']: The curve's colour is put in diffuseColor; lines are not lit and take their colour from emissiveColor, which is left black.
+ADDED  court-5/set-c fault-06.x3d ['wasted']: repeatS and repeatT are false, so texture coordinates beyond 0..1 are clamped and the picture cannot tile.
+ADDED  court-5/set-c fault-09.x3d ['wasted']: The pane's Appearance uses alphaMode MASK; with the default alphaCutoff 0.5 its alpha of 0.3 is below the cutoff, so the whole pane is discarded.
+ADDED  court-5/set-c fault-12.x3d ['wasted']: The Fog has a colour and type but no visibilityRange; the default 0 means no fog at all.
+ADDED  court-5/set-c fault-14.x3d ['wasted']: The light sets shadowIntensity but leaves shadows at its default false, so no shadow is cast.
+ADDED  court-5/set-c fault-15.x3d ['seen']: The Viewpoint keeps the default centerOfRotation 0 0 0 although the vase is at 30 1 0, so examining orbits around empty space thirty metres away.
+ADDED  court-5/set-c fault-17.x3d ['seen']: visibilityLimit is 25, so the far clipping plane lies in front of the towers at 60 metres.
+ADDED  court-5/set-c fault-18.x3d ['levels']: The LOD children are listed coarsest first; the first child is the one shown nearest, so the versions are used in reverse.
+ADDED  court-5/set-c fault-19.x3d ['levels']: The LOD keeps its default center 0 0 0 although every level is drawn a hundred metres away, so the distance is measured to the origin and never falls inside the
+ADDED  court-5/set-c fault-20.x3d ['heard']: The Sound is a sibling of the radio's Transform and has no location, so it is emitted at the origin with a ten-metre reach, forty metres from the radio and the 
+MISSED court-3/set-a fault-17.x3d: The Closeup Viewpoint is listed before Overview, so Closeup is bound at load
+MISSED court-4/set-a fault-12.x3d: The TouchSensor sits among the floor's children instead of beside the button's geometry, so it senses the floor and not the button.
+MISSED court-4/set-a fault-17.x3d: TouchSensor.isActive sends TRUE on press and FALSE on release, and the script flips its state on every event without looking at the value, so each click flips the lamp twice.
+MISSED court-4/set-b fault-08.x3d: xDimension and zDimension are swapped (3 and 5 instead of 5 and 3) while the 15 heights are laid out as 3 rows of 5, so the heights are re-read as 5 rows of 3.
+MISSED court-4/set-b fault-16.x3d: The Inline url says support_bracket.x3d (underscore) but the file is support-bracket.x3d (hyphen), so the reference cannot be resolved.
+MISSED court-4/set-b fault-20.x3d: The door Transform rotates about its own origin (the middle of the leaf) because no center is given for the hinge edge.
+MISSED court-5/set-b fault-01.x3d: The beacon's Transform is nested inside the Transform that scales the centimetre model by 0.01, so its 2 m offset and 15 cm radius are scaled a hundredfold down.
+MISSED court-5/set-b fault-17.x3d: The Rectangle2D is left in its native X-Y plane (no rotation on its Transform), so it stands upright instead of lying on the ground.
+MISSED court-5/set-b fault-20.x3d: geoCoords is written longitude first (2.2945 48.8584) although the declared GD system reads latitude first.
+MISSED court-5/set-c fault-07.x3d: The texture coordinates assume the image origin is at the top left; X3D puts t=0 at the bottom, so the picture is mapped upside down.
+MISSED court-5/set-c fault-13.x3d: The sky colours are listed from the horizon upward; skyColor starts at the zenith, so the gradient is upside down.

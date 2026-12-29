@@ -1,0 +1,10 @@
+name = "x3d-court"
+version = "0.1.0"
+defaultTargets = ["Court", "x3d-court"]
+
+[[lean_lib]]
+name = "Court"
+
+[[lean_exe]]
+name = "x3d-court"
+root = "Main"
